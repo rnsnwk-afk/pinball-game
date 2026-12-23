@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Комета — пинбол</title>
+<meta name="claude:search" content="Пинбол в браузере: честная физика шара и лапок, три гриба, мишени, вертушка, портал, пять заданий подряд и режим трёх шаров. Управление касанием слева и справа или клавишами, рекорд сохраняется.">
+<meta name="description" content="Пинбол с настоящей физикой: лапки, грибы, мишени, портал и пять заданий. Работает пальцами и с клавиатуры.">
+<meta property="og:title" content="Комета — пинбол">
+<meta property="og:description" content="Пинбол с настоящей физикой: лапки, грибы, мишени, портал и пять заданий. Работает пальцами и с клавиатуры.">
+<meta name="theme-color" content="#ff5a9e">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@700;800&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="play.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main class="view">
+<canvas aria-label="Стол для пинбола"></canvas>
+<header class="hud"><div class="panel"><strong class="score">0</strong><div class="row"><span class="balls" aria-label="Шары"></span><span class="times"></span></div></div><span class="sp"></span><button type="button" class="ib" id="sound"></button><button type="button" class="ib" id="pause"></button></header>
+<p class="task" aria-live="polite"></p>
+<section class="cover" hidden></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
