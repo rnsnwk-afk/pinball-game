@@ -90,6 +90,40 @@ node --test   # нужен Node.js 20 или новее
 
 <p align="center"><img src="docs/look/line.svg" alt="" width="100%"></p>
 
+<details>
+
+<summary><strong>Статистика проекта</strong></summary>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/pinball-game/commits/main"><img src="https://img.shields.io/github/last-commit/rnsnwk-afk/pinball-game?style=flat&amp;color=d74b94" alt="Последний коммит"></a>
+  <a href="https://github.com/rnsnwk-afk/pinball-game/stargazers"><img src="https://img.shields.io/github/stars/rnsnwk-afk/pinball-game?style=flat&amp;color=d74b94" alt="Звёзды"></a>
+  <a href="https://github.com/rnsnwk-afk/pinball-game/forks"><img src="https://img.shields.io/github/forks/rnsnwk-afk/pinball-game?style=flat&amp;color=d74b94" alt="Форки"></a>
+  <a href="https://github.com/rnsnwk-afk/pinball-game/issues"><img src="https://img.shields.io/github/issues/rnsnwk-afk/pinball-game?style=flat&amp;color=d74b94" alt="Открытые задачи"></a>
+  <a href="https://github.com/rnsnwk-afk/pinball-game/"><img src="https://img.shields.io/github/repo-size/rnsnwk-afk/pinball-game?style=flat&amp;color=d74b94" alt="Размер репозитория"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/pinball-game/graphs/contributors"><picture><source media="(prefers-color-scheme: light)" srcset="docs/showcase/chart-light.svg"><img src="docs/showcase/chart.svg" alt="Языки и коммиты проекта" width="100%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/pinball-game/commits/main/"><picture><source media="(prefers-color-scheme: light)" srcset="docs/showcase/events-light.svg"><img src="docs/showcase/events.svg" alt="Коммиты за 30 дней" width="100%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/pinball-game/commits/main/"><picture><source media="(prefers-color-scheme: light)" srcset="docs/showcase/grid-light.svg"><img src="docs/showcase/grid.svg" alt="Календарь коммитов" width="100%"></picture></a>
+</p>
+
+<p align="center">
+  <sub>Графики на 23.12.2026 · <a href="docs/showcase/">Галерея оформления</a></sub>
+</p>
+
+</details>
+
+<p align="center">
+  <a href="https://rnsnwk-afk.github.io/rnsnwk-afk/?category=games#catalog">Большие игры</a> &nbsp;·&nbsp; <a href="https://github.com/rnsnwk-afk/pinball-game/discussions">Обсуждения</a> &nbsp;·&nbsp; <a href="https://github.com/rnsnwk-afk/pinball-game/releases/tag/showcase-2026.12">Скачать оформление</a>
+</p>
+
 <a id="more"></a>
 
 <h3 align="center">Другие игры</h3>
